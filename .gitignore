@@ -1,0 +1,17 @@
+.env
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+docker-compose.yml
+/deploy/httpd.conf
+deploy/mysql
+.idea
+/ref
+sftp-config.json
+sftp-config-alt.json
